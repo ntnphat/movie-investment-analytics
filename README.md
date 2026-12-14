@@ -1,5 +1,7 @@
 # Movie Investment Analytics
 
+**English:** [README.en.md](README.en.md)
+
 Đề án cuối khóa Computer Science Foundation: Data.
 
 Phân tích hiệu quả tài chính của 7.668 bộ phim phát hành từ 1980 đến 2020, đóng gói
